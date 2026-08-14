@@ -1,0 +1,60 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# VS Code
+.vscode/
+
+# IDEs and editors
+.idea/
+*.sublime-workspace
+
+# Environment files
+.env
+.venv
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# macOS
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+
+# Local runtime data
+instance/
+uploads/
+outputs/
+
+# Large model checkpoint: keep locally or host separately.
+model_convnext.pth
+
+# Cursor / editor local state
+.cursor/
+.vscode/
+
+# Temporary QA files
+*_tmp.py
+
+# Backups generated during refactor. Keep the original pipeline backup because
+# the wrapper imports it to preserve the previous detection code exactly.
+backups/*.html.bak
+backups/*.txt

@@ -1,0 +1,13 @@
+flask
+flask-sqlalchemy
+torch
+torchvision
+torchaudio
+facenet-pytorch
+timm
+opencv-python
+albumentations
+scikit-image
+PyYAML
+qudida
+numpy
